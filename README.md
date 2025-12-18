@@ -1,5 +1,8 @@
 # Zepto_Data_Analysis_using_MySQL
 An end-to-end data analytics project using MySQL to analyze Zepto’s product data, focusing on pricing, discounts, inventory, and revenue-driven business insights.
+SQL scripts used for data analysis
+Excel dataset used for exploration
+PowerPoint presentation summarizing key findings and recommendations
 
 Zepto Product & Sales Data Analysis
 
@@ -8,6 +11,7 @@ Overview:
 This project is an end-to-end data analytics case study based on a real-world e-commerce product dataset from Zepto. The objective is to analyze pricing, discounts, stock availability, and revenue potential in order to generate actionable business insights that support sales optimization, inventory management, and category-level growth strategies.
 
 The analysis is performed using MySQL and Excel, with results summarized in an executive-ready PowerPoint presentation.
+
 
 Dataset Description:
 
@@ -41,6 +45,7 @@ PowerPoint for presenting insights and recommendations
 
 GitHub for project documentation and version control
 
+
 Analysis Performed:
 
 Total product count and category-wise distribution
@@ -57,6 +62,7 @@ Estimation of potential revenue based on current inventory
 
 Identification of top expensive products within each category using ranking functions
 
+
 Key Insights:
 
 A noticeable portion of products are out of stock, indicating potential lost sales
@@ -66,6 +72,7 @@ Certain categories show strong revenue and growth potential
 Discount strategies vary significantly across categories
 
 High-discount products can be leveraged to drive customer traffic
+
 
 Business Recommendations:
 
@@ -79,11 +86,6 @@ Use data-driven insights to optimize pricing and revenue strategies
 
 Deliverables
 
-SQL scripts used for data analysis
-
-Excel dataset used for exploration
-
-PowerPoint presentation summarizing key findings and recommendations
 
 Key Learnings:
 
