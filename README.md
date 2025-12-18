@@ -2,13 +2,14 @@
 An end-to-end data analytics project using MySQL to analyze Zepto’s product data, focusing on pricing, discounts, inventory, and revenue-driven business insights.
 
 Zepto Product & Sales Data Analysis
-Overview
+
+Overview:
 
 This project is an end-to-end data analytics case study based on a real-world e-commerce product dataset from Zepto. The objective is to analyze pricing, discounts, stock availability, and revenue potential in order to generate actionable business insights that support sales optimization, inventory management, and category-level growth strategies.
 
 The analysis is performed using MySQL and Excel, with results summarized in an executive-ready PowerPoint presentation.
 
-Dataset Description
+Dataset Description:
 
 The dataset contains over 3,700 product-level records. Each record includes the following attributes:
 
@@ -30,7 +31,7 @@ Product weight
 
 A derived metric, potential revenue, is calculated as discounted selling price multiplied by available quantity.
 
-Tools and Technologies
+Tools and Technologies:
 
 MySQL for data storage, querying, and analysis
 
@@ -40,7 +41,7 @@ PowerPoint for presenting insights and recommendations
 
 GitHub for project documentation and version control
 
-Analysis Performed
+Analysis Performed:
 
 Total product count and category-wise distribution
 
@@ -56,7 +57,7 @@ Estimation of potential revenue based on current inventory
 
 Identification of top expensive products within each category using ranking functions
 
-Key Insights
+Key Insights:
 
 A noticeable portion of products are out of stock, indicating potential lost sales
 
@@ -66,7 +67,7 @@ Discount strategies vary significantly across categories
 
 High-discount products can be leveraged to drive customer traffic
 
-Business Recommendations
+Business Recommendations:
 
 Improve inventory planning by addressing low-stock and out-of-stock items
 
@@ -84,6 +85,6 @@ Excel dataset used for exploration
 
 PowerPoint presentation summarizing key findings and recommendations
 
-Key Learnings
+Key Learnings:
 
 This project demonstrates practical experience in SQL querying, analytical thinking, and translating raw data into business insights. It reflects a real-world analytical workflow relevant to data analyst and business analyst roles.
